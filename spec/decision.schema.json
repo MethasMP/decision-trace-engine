@@ -1,0 +1,10 @@
+{
+  "decision_id": "string",
+  "timestamp": "string",
+  "decision_type": "string",
+  "input": {},
+  "output": {},
+  "rule_version": "string",
+  "previous_hash": "string",
+  "current_hash": "string"
+}

@@ -1,0 +1,24 @@
+{
+  "applicant": {
+    "customer_id": "CUST-2024-000123",
+    "age": 32,
+    "employment_status": "FULL_TIME",
+    "employment_years": 6,
+    "monthly_income": 50000
+  },
+  "financial_profile": {
+    "credit_score": 720,
+    "outstanding_debt": 10000,
+    "monthly_debt_payment": 3500
+  },
+  "loan_request": {
+    "loan_type": "PERSONAL_LOAN",
+    "requested_amount": 200000,
+    "tenure_months": 36
+  },
+  "context": {
+    "channel": "MOBILE_APP",
+    "submitted_at": "2026-02-10T09:15:30Z",
+    "country": "TH"
+  }
+}

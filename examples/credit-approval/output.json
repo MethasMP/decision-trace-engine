@@ -1,0 +1,16 @@
+{
+  "decision": "APPROVED",
+  "approved_amount": 200000,
+  "interest_rate": 9.5,
+  "tenure_months": 36,
+  "reason_codes": [
+    "CREDIT_SCORE_ABOVE_THRESHOLD",
+    "DEBT_RATIO_WITHIN_LIMIT",
+    "STABLE_EMPLOYMENT"
+  ],
+  "decision_metadata": {
+    "decision_time": "2026-02-10T09:15:31Z",
+    "rule_version": "credit_policy_v1.2",
+    "risk_grade": "LOW"
+  }
+}
